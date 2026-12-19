@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>投资兵法</title>
+<meta name="description" content="基于十三项核心原则的战略性投资框架——将东方古老兵法智慧精炼并转化为一套现代化、严谨的投资哲学。">
+<link rel="canonical" href="https://www.touzibingfa.com/">
+<link rel="alternate" hreflang="zh-CN" href="https://www.touzibingfa.com/">
+<link rel="alternate" hreflang="en" href="https://www.theartofinvesting.org/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="投资兵法">
+<meta property="og:title" content="投资兵法">
+<meta property="og:description" content="基于十三项核心原则的战略性投资框架">
+<meta property="og:url" content="https://www.touzibingfa.com/">
+<meta property="og:image" content="https://www.touzibingfa.com/images/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/roboto-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/open-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Roboto";font-weight:500;font-style:normal;font-display:swap;src:url(fonts/roboto-500.woff2) format("woff2")}
+@font-face{font-family:"Roboto";font-weight:700;font-style:normal;font-display:swap;src:url(fonts/roboto-700.woff2) format("woff2")}
+@font-face{font-family:"Open Sans";font-weight:400;font-style:normal;font-display:swap;src:url(fonts/open-sans-400.woff2) format("woff2")}
+@font-face{font-family:"Open Sans";font-weight:700;font-style:normal;font-display:swap;src:url(fonts/open-sans-700.woff2) format("woff2")}
+
+:root{
+  --gold:#caa35e;
+  --heading:#857251;
+  --text:#212121;
+  --header-h:55px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+/* Latin characters use Roboto / Open Sans; Chinese characters fall back to the system's Chinese font. */
+body{margin:0;background:#fff;color:var(--text);font-family:"Open Sans","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC","Noto Sans SC",sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+
+/* Header */
+.site-header{position:fixed;top:0;left:0;right:0;z-index:10;height:var(--header-h);display:flex;align-items:center;padding:0 33px;background:transparent;transition:background-color .2s ease,box-shadow .2s ease}
+.site-header.is-scrolled{background:#fff;box-shadow:0 1px 0 rgba(0,0,0,.3),0 2px 2px rgba(0,0,0,.06)}
+.brand{display:flex;align-items:center;text-decoration:none}
+.brand img{width:70px;height:auto}
+.site-title{margin-left:21px;font:500 21px/1 "Roboto","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC","Noto Sans SC",sans-serif;letter-spacing:1px;color:#fff;transition:color .2s ease}
+.is-scrolled .site-title{color:var(--gold)}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;height:100vh;min-height:480px;display:flex;align-items:center;justify-content:center;padding:0 24px;text-align:center;color:#fff;background:#1a1a1a}
+.hero-bg{position:absolute;inset:0;background:url(images/hero.jpg) center/cover no-repeat;will-change:transform}
+.hero-inner{position:relative;max-width:680px}
+.hero h1{margin:0;font:500 59px/1.2 "Roboto","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC","Noto Sans SC",sans-serif}
+.hero .bar{display:block;width:100px;height:8px;margin:11.7px auto 18px;background:var(--gold)}
+.hero p{margin:0;font-size:25.3px;line-height:1.5}
+.scroll-down{position:absolute;z-index:1;left:50%;bottom:22px;width:48px;height:32px;margin-left:-24px;display:flex;align-items:center;justify-content:center;opacity:.6}
+.scroll-down svg{width:26px;height:16px}
+
+/* Content */
+.wrap{width:calc(100% - 48px);max-width:1155px;margin:0 auto}
+.intro{scroll-margin-top:var(--header-h);padding-top:28px}
+.intro .wrap{display:grid;grid-template-columns:364fr 744fr;column-gap:39px;padding-right:8px;align-items:start}
+.intro img{width:324px;margin:0 auto}
+.intro p{margin:0;padding-top:6px;font-size:18.67px;line-height:1.55;text-align:justify}
+.intro p + p{margin-top:16px;padding-top:0}
+.divider{width:calc(100% - 48px);max-width:1155px;margin:46px auto 0;border:0;border-top:1px solid #dadada}
+
+.principle .wrap{display:grid;grid-template-columns:464fr 645fr;column-gap:38px;padding-right:8px;align-items:start}
+.principle{padding-top:32px}
+.principle + .principle{padding-top:48px}
+.principle .wrap > div{padding-bottom:12px}
+.principle figure{margin:0}
+.principle figure img{width:100%;aspect-ratio:464/259;object-fit:cover}
+.principle h2{margin:15px 0 0;font:700 35px/1.51 "Roboto","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC","Noto Sans SC",sans-serif;color:var(--heading)}
+.principle p{margin:26px 0 0;font-size:16px;line-height:1.57}
+.principle p + p{margin-top:16px}
+.principle strong,.intro strong{font-weight:700}
+
+/* Footer */
+.site-footer{width:calc(100% - 64px);max-width:1139px;margin:61px auto 0;padding-bottom:31px;font-family:Arial,Helvetica,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC","Noto Sans SC",sans-serif;color:#000}
+.disclaimer p{margin:0 0 19px;font-size:14.67px;line-height:1.2;text-align:justify}
+.disclaimer p:last-child{margin-bottom:0}
+.copyright{margin:65px 0 0;font-size:12px;line-height:1.2}
+
+@media (max-width:767px){
+  .site-header{padding:0 0 0 33px}
+  .hero h1{font-size:50px}
+  .hero p{font-size:23.5px}
+  .intro{padding-top:26px}
+  .intro .wrap{display:block;width:100%;padding:0 25px}
+  .intro img{width:261px}
+  .intro p{padding-top:58.5px}
+  .divider{width:auto;margin:83px 17px 0}
+  .principle .wrap{display:block;width:100%;padding:0 25px}
+  .principle{padding-top:48px}
+  .principle + .principle{padding-top:60px}
+  .principle .wrap > div{padding-bottom:0}
+  .principle figure{margin:0 -25px}
+  .principle h2{margin-top:62px;font-size:31px;line-height:1.5}
+  .principle p{margin-top:26px}
+  .site-footer{width:100%;padding-left:25px;padding-right:25px}
+}
+</style>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <a class="brand" href="/">
+    <img src="images/logo-small.png" width="70" height="39" alt="投资兵法 The Art of Investing">
+    <span class="site-title">投资兵法</span>
+  </a>
+</header>
+
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <h1>投资兵法</h1>
+    <span class="bar" aria-hidden="true"></span>
+    <p>基于十三项核心原则的战略性投资框架</p>
+  </div>
+  <a class="scroll-down" href="#intro" aria-label="向下滚动">
+    <svg viewBox="0 0 26 16" aria-hidden="true"><path d="M2 2l11 11L24 2" fill="none" stroke="#fff" stroke-width="3.6"/></svg>
+  </a>
+</section>
+
+<main>
+  <section class="intro" id="intro">
+    <div class="wrap">
+      <img src="images/logo.png" width="680" height="378" alt="投资兵法 — The Art of Investing">
+      <div>
+        <p><strong>《投资兵法》</strong>将东方古老兵法智慧精炼并转化为一套现代化、严谨的投资哲学。其核心理念在于“胜在战前”，强调通过充分准备取代对市场走势的预测，并将基本面分析、估值纪律与风险控制有机结合，以追求长期、可持续的复利增长。</p>
+        <p>在这一体系下，投资被视为战略性行动，而非短期投机；真正的成败取决于耐心的积累、系统化的方法设计，以及对投资者自身情绪的严格管理。</p>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <section class="principle">
+    <div class="wrap">
+      <figure><img src="images/principle-01.jpg" width="1400" height="779" alt="金色棋子立在银币上，背后是股价走势图"></figure>
+      <div>
+        <h2>第一章 : 道天地将法，凡此五者，将莫不闻，知之者胜，不知者不胜。</h2>
+        <p>投资能否实现长期、可持续的成功，关键不在于对市场走势的预测能力，而在于是否具备系统性、前瞻性的准备。每一项投资决策，均应从五个相互关联的核心维度进行全面评估。</p>
+        <p>其一，即投资的本质认知 (<strong>道</strong>) ——投资于企业的长期价值，而非股票价格的短期波动，并据此构建一致且可执行的投资策略。</p>
+        <p>其二，市场环境 (<strong>天</strong>)，综合考量宏观经济背景、周期位置及结构性变化，对潜在机会与风险进行评估。</p>
+        <p>其三，公司 (<strong>地</strong>)，重点审视企业的财务稳健性、可持续的竞争优势以及管理层的治理能力与资本配置素养。</p>
+        <p>其四，投资者自身 (<strong>将</strong>)，客观评估知识储备、风险承受能力与情绪纪律，以确保在市场波动中保持理性与一致性。</p>
+        <p>其五，规则 (<strong>法</strong>)，建立清晰、可重复的投资流程，涵盖风险控制、仓位管理与持续的组合审查机制。</p>
+        <p>唯有当上述五大支柱相互协调、形成闭环，资本方可被有效投入，从而为实现长期、稳健且可持续的投资回报奠定坚实基础。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="principle">
+    <div class="wrap">
+      <figure><img src="images/principle-02.jpg" width="1388" height="773" loading="lazy" alt="身披铠甲的骑士策马冲向楼阁城池"></figure>
+      <div>
+        <h2>第二章 : 胜兵先胜而后求战，败兵先战而后求胜。</h2>
+        <p>在资本正式投入之前，必须确认投资标的已具备实现长期成功的必要条件。企业应同时满足三项核心要素：其一，拥有可持续且难以复制的竞争优势；其二，具备卓越、诚信且以股东价值为导向的管理团队；其三，当前市场价格处于合理区间，或显著低于其估算的内在价值。</p>
+        <p>唯有在上述前提条件同时成立的情况下，投资方能在市场波动与不确定性中保持结构性优势，并显著提升实现长期、稳健回报的概率。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="principle">
+    <div class="wrap">
+      <figure><img src="images/principle-03.jpg" width="1388" height="758" loading="lazy" alt="骑士在漫天风沙中策马疾驰"></figure>
+      <div>
+        <h2>第三章 : 故兵闻拙速，未睹巧之久也。</h2>
+        <p>在高确定性投资机会出现之际，投资者需在充分分析的基础上果断执行，在理性判断与行动效率之间取得平衡，以避免因犹豫不决而错失最优入场时点。鉴于市场信息与机会变化迅速，决策延迟往往会削弱潜在回报，甚至放大不必要的风险。</p>
+        <p>通过聚焦决定性因素并保持高效、纪律化的执行，投资者方能将研究洞察有效转化为可持续的投资优势。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="principle">
+    <div class="wrap">
+      <figure><img src="images/principle-04.jpg" width="1388" height="764" loading="lazy" alt="金色国王棋子屹立在倒下的银色棋子之间"></figure>
+      <div>
+        <h2>第四章 : 不战而屈人之兵。</h2>
+        <p>可持续的投资回报源于结构性优势的持续累积，而非依赖频繁的短期交易。通过长期持有具备内在价值与竞争优势的优质企业，投资者不仅能够充分释放复利效应，同时亦可有效降低交易成本与决策噪音。</p>
+        <p>这种以战略耐心为核心的投资方式，使投资者无需参与短期投机或激烈的资本博弈，亦能在时间的作用下实现稳健而卓越的长期投资成果。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="principle">
+    <div class="wrap">
+      <figure><img src="images/principle-05.jpg" width="1388" height="746" loading="lazy" alt="一块金色拼图嵌入银色拼图之中"></figure>
+      <div>
+        <h2>第五章 : 知彼知己，百战不殆。</h2>
+        <p>投资决策应建立在对自身能力与企业本质的双重理解之上。在资本投入之前，投资者不仅需审慎评估自身的资金状况、投资目标、风险承受能力及对相关领域的认知程度，亦应对拟投资企业的基本面、盈利结构与长期收益潜力进行系统而严格的分析。</p>
+        <p>唯有当自我认知与对企业价值的判断相互匹配、形成一致的决策基础时，方能制定契合自身能力边界的投资策略，从而显著提升实现长期、可持续投资成功的概率。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="principle">
+    <div class="wrap">
+      <figure><img src="images/principle-06.jpg" width="1388" height="782" loading="lazy" alt="双手护住一面印有美元符号的金属盾牌"></figure>
+      <div>
+        <h2>第六章 : 先为不可胜，以待敌之可胜。</h2>
+        <p>资本保全应始终置于投资决策的首位，并以耐心等待高质量机会作为基本前提。投资者应专注于具备稳固基本面与长期竞争优势的优质企业，仅在其市场价格处于合理区间或显著低于内在价值时审慎建立仓位，同时避免参与商业结构脆弱或优势不具可持续性的投资标的。</p>
+        <p>通过在入场阶段有效控制下行风险，投资者方能在后续持有过程中以时间换取价值的释放，实现长期回报。先确保自身处于“不可败”的位置，再投入资本以争取胜利，是实现可持续投资成功的根本原则。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="principle">
+    <div class="wrap">
+      <figure><img src="images/principle-07.jpg" width="1388" height="779" loading="lazy" alt="身披铠甲的骑士穿越火海策马前进"></figure>
+      <div>
+        <h2>第七章 : 胜敌而益强。</h2>
+        <p>在实现投资收益之后，应以纪律化的方式将已获得的回报重新配置至其他具备高质量与高确定性的投资机会之中，以进一步放大复利效应并提升整体组合的韧性。</p>
+        <p>通过系统性地强化已被验证有效的投资配置，使利润在不同机会间持续滚动与扩张，资本得以在可控风险下实现长期、稳健的增长。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="principle">
+    <div class="wrap">
+      <figure><img src="images/principle-08.jpg" width="1388" height="773" loading="lazy" alt="一枚白色兵卒面对一排黑色棋子"></figure>
+      <div>
+        <h2>第八章 : 古之所谓善战者，胜于易胜者也。</h2>
+        <p>投资活动应聚焦于成功概率较高的机会，优先选择具备稳固经济护城河、强大品牌力及可持续防御优势的优质企业。在参与此类企业时，需同时重视价格的合理性，以确保在可控风险下获取具备吸引力的回报预期。</p>
+        <p>真正的理性投资，在于将严谨的企业筛选与审慎的估值判断相结合，从而构建具备长期有效性的结构性优势。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="principle">
+    <div class="wrap">
+      <figure><img src="images/principle-09.jpg" width="1388" height="782" loading="lazy" alt="骑兵队伍驶入雾气弥漫的战场"></figure>
+      <div>
+        <h2>第九章 : 避其锐气，击其惰归。</h2>
+        <p>投资者应避免在股价处于高位或情绪过热阶段盲目入场，而应保持耐心，等待估值回归合理区间或出现明显错位定价时再行部署。选股与入场时点同等重要，二者相辅相成，共同决定投资结果的质量。</p>
+        <p>通过审慎把握短期市场波动所带来的价格偏差，在长期持有优质企业的前提下，投资者方能在降低下行风险的同时，实现稳健而可持续的投资回报。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="principle">
+    <div class="wrap">
+      <figure><img src="images/principle-10.jpg" width="1388" height="776" loading="lazy" alt="身披铠甲的骑士率领手持红白盾牌的士兵"></figure>
+      <div>
+        <h2>第十章 : 无恃其不来，恃吾有以待也。</h2>
+        <p>市场危机既蕴含风险，也孕育机会。充分准备的投资者通过维持充足现金流、持续关注企业基本面，并提前制定行动计划，能够在估值低迷之时果断进行布局。</p>
+        <p>科学的危机管理策略使潜在的不利事件转化为可捕捉的投资机会，从而推动组合价值的长期增长，而非被短期市场波动所左右。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="principle">
+    <div class="wrap">
+      <figure><img src="images/principle-11.jpg" width="1388" height="773" loading="lazy" alt="桌上摆放着地图、指南针、钱币和笔记本"></figure>
+      <div>
+        <h2>第十一章 : 故明君贤将，所以动而胜人，成功出于众者，先知也。</h2>
+        <p>投资决策应以严谨研究与全面分析为基础。长期获利的投资者通过系统化地收集、验证并解读各类信息，识别具备可持续竞争优势的优质企业。</p>
+        <p>深入的情报分析不仅为入场与退出时机提供指导，更决定了投资组合中高质量标的的甄选与配置，从而奠定长期稳健回报的基础。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="principle">
+    <div class="wrap">
+      <figure><img src="images/principle-12.jpg" width="1388" height="767" loading="lazy" alt="水滴落在倒映着棋盘的水面上溅起水柱"></figure>
+      <div>
+        <h2>第十二章 : 兵无常势，水无常形，能因敌变化而取胜者，谓之神。</h2>
+        <p>投资者应持续跟踪企业及行业的发展动态，并在基本面出现变化时，基于严谨研究与理性判断，灵活调整投资策略。</p>
+        <p>长期持有并非被动固守，而是在充分分析基础上作出的战略性决策。将灵活性与长期投资策略相结合，使投资者能够在多变的市场环境中实现稳健且可持续的回报。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="principle">
+    <div class="wrap">
+      <figure><img src="images/principle-13.jpg" width="1388" height="776" loading="lazy" alt="身披全副铠甲的武士静坐在烟雾缭绕的室内"></figure>
+      <div>
+        <h2>第十三章 : 善用兵者，修道而保法，故能为胜败之政。</h2>
+        <p>投资成功依赖于清晰的策略、扎实的分析能力以及严格的纪律约束。自律、心理韧性与对既定规则的遵循，是确保投资计划能够有效落地的关键。</p>
+        <p>通过持续提升心态素质、强化执行纪律，并严格遵循投资流程，投资者能够在控制风险的同时，实现长期稳健且可持续的收益。</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="disclaimer">
+    <p><strong>免责声明:</strong><br>本网站所提供的内容仅用于信息与教育目的，旨在介绍投资理念、策略和原则，并不构成任何形式的投资建议、推荐或招揽。投资涉及风险，可能导致部分或全部本金损失。访问者在根据本网站内容做出任何投资决策前，应自行进行独立分析和判断，或咨询具备专业资质的投资顾问。</p>
+    <p>本网站不对因使用内容而产生的任何直接或间接损失承担责任。过去的业绩或案例不代表未来表现。投资者应充分理解自身风险承受能力，并谨慎决策。</p>
+    <p>本网站及其内容版权归 Million Leaf Pte Ltd 所有，未经书面许可不得转载、引用或用于商业用途。</p>
+  </div>
+  <p class="copyright">© 2026 Million Leaf Pte Ltd (UEN : 202344817D) | Website: <a href="https://millionleaf.com">https://millionleaf.com</a></p>
+</footer>
+
+<script>
+(function () {
+  var header = document.querySelector('.site-header');
+  var hero = document.querySelector('.hero');
+  var bg = document.querySelector('.hero-bg');
+  var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var queued = false;
+  function update() {
+    queued = false;
+    var y = window.scrollY || window.pageYOffset;
+    header.classList.toggle('is-scrolled', y > 0);
+    // The hero photo scrolls at half speed, like the original site.
+    if (!still && y <= hero.offsetHeight) bg.style.transform = 'translate3d(0,' + (y * 0.5) + 'px,0)';
+  }
+  window.addEventListener('scroll', function () {
+    if (!queued) { queued = true; window.requestAnimationFrame(update); }
+  }, { passive: true });
+  update();
+})();
+</script>
+</body>
+</html>
